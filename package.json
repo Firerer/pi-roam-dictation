@@ -1,0 +1,40 @@
+{
+	"name": "pi-roam-dictation",
+	"version": "0.2.2",
+	"type": "module",
+	"exports": {
+		"./contract": "./contract.ts"
+	},
+	"engines": {
+		"node": ">=26.15.1"
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-roam": "^1.10.0"
+	},
+	"devDependencies": {
+		"@earendil-works/pi-roam": "1.11.0",
+		"@biomejs/biome": "2.3.5",
+		"@types/node": "22.19.19",
+		"typescript": "7.1.1-rc"
+	},
+	"scripts": {
+		"format": "biome format --write .",
+		"check": "tsc -p . && pi-roam plugin check .",
+		"test": "node --test \"test/*.test.ts\""
+	},
+	"description": "Local microphone dictation for Pi Roam using T3 Code and Qwen3 ASR.",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/Firerer/pi-roam-dictation.git"
+	},
+	"files": [
+		"plugin.json",
+		"plugin.ts",
+		"audio.ts",
+		"engine.ts",
+		"contract.ts",
+		"server.ts",
+		"web.tsx",
+		"CHANGELOG.md"
+	]
+}

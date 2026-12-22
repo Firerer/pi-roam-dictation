@@ -1,0 +1,7 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "roamdictation.local",
+	"version": "0.2.2",
+	"title": "Pi Roam Dictation",
+	"description": "Dictate into the composer using local Qwen3 ASR."
+}
